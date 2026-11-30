@@ -1,7 +1,7 @@
 # Kustomisasi penting LinuxBeginnings
 
-Snapshot ringkas 28 November 2026. Hanya file personal penting, bukan seluruh dotfiles.
-Semua path tujuan berikut relatif terhadap `~/.config/hypr/`.
+Snapshot ringkas 28 November 2026, diperbarui 30 November 2026. Hanya file personal penting, bukan seluruh dotfiles.
+Path tujuan relatif terhadap `~/.config/hypr/`, kecuali yang ditulis lengkap.
 
 | File backup | Tujuan | Perubahan |
 | --- | --- | --- |
@@ -12,7 +12,10 @@ Semua path tujuan berikut relatif terhadap `~/.config/hypr/`.
 | UserScripts/CustomScreenshot.sh | sama | Script screenshot personal yang dirujuk keybind |
 | waybar/TOP-Default-Laptop | waybar/configs/TOP-Default-Laptop | Bar sederhana, judul window dan workspace angka di kiri |
 | waybar/Dark-Half-Moon.css | waybar/style/Dark-Half-Moon.css | Item tray transparan, ikon simbolik terang |
+| waybar/ModulesGroups | sama | Entri app drawer dan hardware drawer disederhanakan |
+| waybar/Modules | sama | Format 24 jam, dengan detik pada jam utama |
 | rofi/config.rasi | sama | Relevance sorting: sort true, metode fzf; pilihan tema saat snapshot |
+| swaync/config.json | `~/.config/swaync/config.json` | Batas tinggi popup notifikasi 180 px |
 
 ## Restore
 
@@ -20,9 +23,10 @@ Semua path tujuan berikut relatif terhadap `~/.config/hypr/`.
 - Setelah update besar, bandingkan file lalu pindahkan perubahan personal; jangan otomatis menimpa semuanya, karena API Lua/module upstream dapat berubah.
 - Keybind mungkin merujuk script upstream yang tidak disertakan. Periksa path tersebut pada instalasi baru.
 - Rofi masih memerlukan tema/import bawaan pada instalasi baru.
-- Waybar masih memerlukan Modules, ModulesCustom, ModulesGroups, ModulesWorkspaces, UserModules dan aset dari instalasi baru. Jika suatu module dihapus upstream, sesuaikan susunan bar.
+- Waybar masih memerlukan ModulesCustom, ModulesWorkspaces, UserModules dan aset dari instalasi baru. Jika suatu module dihapus upstream, sesuaikan susunan bar.
 - Pastikan `waybar/config` menunjuk ke `waybar/configs/TOP-Default-Laptop` dan `waybar/style.css` ke `waybar/style/Dark-Half-Moon.css` bila ingin memakai preset ini.
 - Verifikasi: `hyprctl reload`, lalu `hyprctl configerrors`. Reload Waybar: `pkill -USR2 -x waybar`.
+- Setelah restore konfigurasi SwayNC, jalankan `swaync-client -R`.
 
 File helper layout D/S/M/m sengaja tidak disertakan karena modulenya tidak lagi dipakai di bar.
 Backup ini merupakan referensi kustomisasi, bukan paket dotfiles mandiri.
