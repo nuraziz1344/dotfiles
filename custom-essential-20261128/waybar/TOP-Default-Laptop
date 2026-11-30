@@ -41,6 +41,8 @@
 	"group/mobo_drawer",
 	"pulseaudio",
 	"battery",
+	"custom/keepawake-lock",
+	"custom/keepawake-sleep",
 	"custom/power",
 	],
 }

@@ -1,0 +1,34 @@
+//* ---- 💫 https://github.com/LinuxBeginnings 💫 ---- *//
+/* Waybar Modules Extras */
+
+/* This is where you can add Extra Modules you wish. copy.sh will try to restore*/
+/* this file along with the unique configs and styles. */
+/* IMPORTANT, be mindful with , or ". else waybar will not start */
+
+{
+// KeepAwake toggles (AC-only). Right click on either one toggles the other.
+"custom/keepawake-sleep": {
+	"exec": "$HOME/.config/hypr/scripts/KeepAwake.sh status sleep",
+	"return-type": "json",
+	"align": 0.5,
+	"escape": false,
+	"interval": 5,
+	"signal": 8,
+	"on-click": "$HOME/.config/hypr/scripts/KeepAwake.sh toggle sleep",
+	"on-click-right": "$HOME/.config/hypr/scripts/KeepAwake.sh toggle lock",
+	"tooltip": true,
+},
+
+"custom/keepawake-lock": {
+	"exec": "$HOME/.config/hypr/scripts/KeepAwake.sh status lock",
+	"return-type": "json",
+	"align": 0.5,
+	"escape": false,
+	"interval": 5,
+	"signal": 8,
+	"on-click": "$HOME/.config/hypr/scripts/KeepAwake.sh toggle lock",
+	"on-click-right": "$HOME/.config/hypr/scripts/KeepAwake.sh toggle sleep",
+	"tooltip": true,
+},
+
+}

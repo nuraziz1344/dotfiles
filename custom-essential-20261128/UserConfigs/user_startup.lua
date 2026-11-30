@@ -48,7 +48,7 @@ local exec_once = user_startup_helper.exec_once
 local startup_commands = {
   "copyq --start-server",
   "$UserScripts/BatteryMonitor.sh",
-  "$UserScripts/PowerStateMonitor.sh",
+  [["${XDG_CONFIG_HOME:-$HOME/.config}/hypr/UserScripts/PowerStateMonitor.sh"]],
   "thunar --daemon",
   "flatpak run cz.viceverse.serein",
 }

@@ -280,6 +280,28 @@ tooltip label {
   padding: 10px 10px;
 }
 
+#custom-keepawake-lock,
+#custom-keepawake-sleep {
+  font-family: "JetBrainsMono Nerd Font Mono";
+  font-size: 18px;
+  color: #e6e1cf;
+  background: #0f1419;
+  border-radius: 50px;
+  margin: 5px 0px;
+  padding: 2px 7px;
+  min-width: 18px;
+}
+
+#custom-keepawake-lock.on,
+#custom-keepawake-sleep.on {
+  color: #95e6cb;
+}
+
+#custom-keepawake-lock.unavailable,
+#custom-keepawake-sleep.unavailable {
+  color: #9da9b3;
+}
+
 #custom-power {
   color: #d2a6ff;
   background: #0f1419;
